@@ -1,0 +1,11 @@
+.cache/
+.local/
+install.log
+.npm/
+node_modules/
+archive*.tar.gz
+backup/
+.next/
+cache/
+logs/
+crash-reports/
